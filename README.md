@@ -27,3 +27,9 @@ Created End-to-end web scraping, pandas to scrape and clean, SQL database for sa
     - Provides clear titles, instructions, and descriptions for user guidance.
 
 
+Setup :
+ - In this project uses a virtual environment (.venv), and selenium, webdriver-manager, and pandas installed. Scripts are run from inside the project folder so the CSV and database files land next to them.
+ - On timeanddate.com/weather, the main <table> holds about 143 cities, one per row, with class-named cells (tad-weather-table__city-cell, __temperature-cell, and so on). The condition is in the icon's data-tooltip attribute, the wind direction is in an SVG <title>, and each city links to a detail page with a label/value table (Humidity, Pressure, Visibility, Dew Point).
+ - In scraper.py, Selenium reads the overview rows using CSS selectors where classes exist and XPath only where they don't. The SVG title, and detail-table values found by their <th> label. It then visits a capped number of city pages (DETAIL_LIMIT) with random 2–4 second pauses. It handles missing tags safely, skips duplicate cities by URL, and saves everything to raw_weather.csv
+ - In cleaning.py, we loaded the raw CSV into pandas, removes duplicates, and converts malformed text into numbers (41 °F → 5.0 °C, 6 mph → 9.7 km/h, 68% → 68). It splits combined fields (California, Los Angeles → city; Clear. Quite cool → sky + feel) and fills or drops missing values: wind direction becomes "Calm", and rows without a temperature are dropped. It also adds temperature bands with pd.cut and prints before/after stages plus groupings by country, sky condition, and temperature band.
+ - For Storage, we used clean_weather.csv file to save the cleaned data and a SQLite database (weather.db, table weather)
