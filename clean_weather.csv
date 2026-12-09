@@ -1,0 +1,142 @@
+city_name,country,sky,feel,temp_c,temp_band,wind_kmh,wind_direction,humidity_pct,local_time,url
+Accra,Ghana,Clear,Warm,26.1,Warm,11.3,From West,79.0,Thu 2:49 am,https://www.timeanddate.com/weather/ghana/accra
+Addis Ababa,Ethiopia,Passing clouds,Cool,12.8,Mild,,Calm,63.0,Thu 5:49 am,https://www.timeanddate.com/weather/ethiopia/addis-ababa
+Adelaide,Australia,Cool,,21.1,Warm,6.4,From West,63.0,Thu 1:19 pm,https://www.timeanddate.com/weather/australia/adelaide
+Algiers,Algeria,Clear,Cool,16.7,Mild,0.0,Calm,79.0,Thu 3:49 am,https://www.timeanddate.com/weather/algeria/algiers
+Almaty,Kazakhstan,Low clouds,Chilly,0.0,Freezing,9.7,From North,100.0,Thu 7:49 am,https://www.timeanddate.com/weather/kazakstan/almaty
+Amman,Jordan,Rain,Overcast,10.0,Cold,14.5,From West-southwest,94.0,Thu 5:49 am,https://www.timeanddate.com/weather/jordan/amman
+Amsterdam,Netherlands,Fog,Cool,7.8,Cold,4.8,From Southeast,100.0,Thu 3:49 am,https://www.timeanddate.com/weather/netherlands/amsterdam
+Anadyr,Russia,Overcast,Cold,-10.0,Freezing,29.0,From North,81.0,Thu 2:49 pm,https://www.timeanddate.com/weather/russia/anadyr
+Anchorage,USA,Passing clouds,Cold,-4.4,Freezing,8.0,From North-northeast,96.0,Wed 5:49 pm,https://www.timeanddate.com/weather/usa/anchorage
+Ankara,Turkey,Light snow,Passing clouds,2.2,Cold,16.1,From Northeast,93.0,Thu 5:49 am,https://www.timeanddate.com/weather/turkey/ankara
+Antananarivo,Madagascar,Passing clouds,Mild,20.0,Mild,14.5,From East-southeast,100.0,Thu 5:49 am,https://www.timeanddate.com/weather/madagascar/antananarivo
+Asuncion,Paraguay,Clear,Mild,22.8,Warm,8.0,From South-southeast,78.0,Wed 11:49 pm,https://www.timeanddate.com/weather/paraguay/asuncion
+Athens,Greece,Quite cool,,5.0,Cold,20.9,From East-northeast,70.0,Thu 4:49 am,https://www.timeanddate.com/weather/greece/athens
+Atlanta,USA,Clear,Cool,8.3,Cold,0.0,Calm,83.0,Wed 9:49 pm,https://www.timeanddate.com/weather/usa/atlanta
+Auckland,New Zealand,Scattered clouds,Mild,21.1,Warm,27.4,From Southwest,69.0,Thu 3:49 pm,https://www.timeanddate.com/weather/new-zealand/auckland
+Bangkok,Thailand,Passing clouds,Warm,30.0,Warm,11.3,From North-northeast,66.0,Thu 9:49 am,https://www.timeanddate.com/weather/thailand/bangkok
+Barcelona,Spain,Passing clouds,Cool,11.1,Mild,20.9,From Northwest,82.0,Thu 3:49 am,https://www.timeanddate.com/weather/spain/barcelona
+Beijing,China,Passing clouds,Quite cool,6.1,Cold,12.9,From North-northwest,29.0,Thu 10:49 am,https://www.timeanddate.com/weather/china/beijing
+Beirut,Lebanon,Light rain,Overcast,16.7,Mild,29.0,From South-southeast,74.0,Thu 4:49 am,https://www.timeanddate.com/weather/lebanon/beirut
+Belgrade,Serbia,Low clouds,Cold,-5.0,Freezing,3.2,From North,,Thu 3:49 am,https://www.timeanddate.com/weather/serbia/belgrade
+Bengaluru,India,Scattered clouds,Mild,20.0,Mild,12.9,From East,,Thu 8:19 am,https://www.timeanddate.com/weather/india/bengaluru
+Berlin,Germany,Overcast,Chilly,3.9,Cold,9.7,From Southwest,,Thu 3:49 am,https://www.timeanddate.com/weather/germany/berlin
+Bogota,Colombia,Partly cloudy,Cool,15.0,Mild,4.8,From North-northwest,,Wed 9:49 pm,https://www.timeanddate.com/weather/colombia/bogota
+Boston,USA,Passing clouds,Chilly,3.9,Cold,12.9,From South-southwest,,Wed 9:49 pm,https://www.timeanddate.com/weather/usa/boston
+Brasilia,Brazil,Clear,Mild,22.8,Warm,4.8,From Northwest,,Wed 11:49 pm,https://www.timeanddate.com/weather/brazil/brasilia
+Brisbane,Australia,Warm,,28.9,Warm,1.6,From North-northeast,,Thu 12:49 pm,https://www.timeanddate.com/weather/australia/brisbane
+Brussels,Belgium,Passing clouds,Cool,7.8,Cold,14.5,From South,,Thu 3:49 am,https://www.timeanddate.com/weather/belgium/brussels
+Bucharest,Romania,Clear,Cold,-7.8,Freezing,8.0,From West,,Thu 4:49 am,https://www.timeanddate.com/weather/romania/bucharest
+Budapest,Hungary,Ice fog,Cold,-6.1,Freezing,4.8,From West,,Thu 3:49 am,https://www.timeanddate.com/weather/hungary/budapest
+Buenos Aires,Argentina,Passing clouds,Refreshingly cool,16.1,Mild,19.3,From Southeast,,Wed 11:49 pm,https://www.timeanddate.com/weather/argentina/buenos-aires
+Cairo,Egypt,Clear,Cool,13.9,Mild,14.5,From West-southwest,,Thu 4:49 am,https://www.timeanddate.com/weather/egypt/cairo
+Calgary,Canada,Passing clouds,Chilly,0.0,Freezing,16.1,From South,,Wed 8:49 pm,https://www.timeanddate.com/weather/canada/calgary
+Canberra,Australia,Sunny,Hot,32.2,Hot,35.4,From West-northwest,,Thu 1:49 pm,https://www.timeanddate.com/weather/australia/canberra
+Cape Town,South Africa,Clear,Cool,16.1,Mild,25.7,From South,,Thu 4:49 am,https://www.timeanddate.com/weather/south-africa/cape-town
+Caracas,Venezuela,Passing clouds,Warm,26.1,Warm,3.2,From East,,Wed 10:49 pm,https://www.timeanddate.com/weather/venezuela/caracas
+Casablanca,Morocco,Cool,,13.9,Mild,4.8,From South,,Thu 2:49 am,https://www.timeanddate.com/weather/morocco/casablanca
+Chicago,USA,High level clouds,Cool,10.0,Cold,14.5,From South,,Wed 8:49 pm,https://www.timeanddate.com/weather/usa/chicago
+Copenhagen,Denmark,Clear,Quite cool,5.0,Cold,14.5,From West-northwest,,Thu 3:49 am,https://www.timeanddate.com/weather/denmark/copenhagen
+Dallas,USA,Passing clouds,Mild,20.0,Mild,25.7,From Southeast,,Wed 8:49 pm,https://www.timeanddate.com/weather/usa/dallas
+Dar es Salaam,Tanzania,Passing clouds,Warm,27.8,Warm,12.9,From Northeast,,Thu 5:49 am,https://www.timeanddate.com/weather/tanzania/dar-es-salaam
+Darwin,Australia,Mostly cloudy,Warm,31.1,Hot,12.9,From West,,Thu 12:19 pm,https://www.timeanddate.com/weather/australia/darwin
+Denver,USA,Passing clouds,Quite cool,6.1,Cold,11.3,From Southeast,,Wed 7:49 pm,https://www.timeanddate.com/weather/usa/denver
+Detroit,USA,Clear,Quite cool,5.6,Cold,4.8,From South-southeast,,Wed 9:49 pm,https://www.timeanddate.com/weather/usa/detroit
+Dhaka,Bangladesh,Clear,Mild,19.4,Mild,0.0,Calm,,Thu 8:49 am,https://www.timeanddate.com/weather/bangladesh/dhaka
+Doha,Qatar,Clear,Warm,26.1,Warm,24.1,From South-southeast,,Thu 5:49 am,https://www.timeanddate.com/weather/qatar/doha
+Dubai,United Arab Emirates,Clear,Mild,23.9,Warm,14.5,From South-southeast,,Thu 6:49 am,https://www.timeanddate.com/weather/united-arab-emirates/dubai
+Dublin,Ireland,Passing clouds,Chilly,0.0,Freezing,11.3,From West-northwest,,Thu 2:49 am,https://www.timeanddate.com/weather/ireland/dublin
+Edmonton,Canada,Passing clouds,Cold,-5.0,Freezing,11.3,From South,,Wed 8:49 pm,https://www.timeanddate.com/weather/canada/edmonton
+Frankfurt,Germany,Passing clouds,Chilly,2.8,Cold,4.8,From Northeast,,Thu 3:49 am,https://www.timeanddate.com/weather/germany/frankfurt
+Guatemala City,Guatemala,Clear,Mild,18.9,Mild,25.7,From North-northeast,,Wed 8:49 pm,https://www.timeanddate.com/weather/guatemala/guatemala-city
+Halifax,Canada,Clear,Cold,-3.9,Freezing,11.3,From West-southwest,,Wed 10:49 pm,https://www.timeanddate.com/weather/canada/halifax
+Hanoi,Vietnam,Mostly cloudy,Warm,25.0,Warm,8.0,From East,,Thu 9:49 am,https://www.timeanddate.com/weather/vietnam/hanoi
+Harare,Zimbabwe,Passing clouds,Mild,22.8,Warm,14.5,From East-southeast,,Thu 4:49 am,https://www.timeanddate.com/weather/zimbabwe/harare
+Havana,Cuba,Passing clouds,Warm,25.0,Warm,9.7,From East-northeast,,Wed 10:49 pm,https://www.timeanddate.com/weather/cuba/havana
+Helsinki,Finland,Light rain,Passing clouds,6.1,Cold,9.7,From West-southwest,,Thu 4:49 am,https://www.timeanddate.com/weather/finland/helsinki
+Hong Kong,Hong Kong,Sunny,Warm,26.1,Warm,4.8,From North,,Thu 10:49 am,https://www.timeanddate.com/weather/hong-kong/hong-kong
+Honolulu,USA,Passing clouds,Warm,26.7,Warm,27.4,From East-northeast,,Wed 4:49 pm,https://www.timeanddate.com/weather/usa/honolulu
+Houston,USA,Low clouds,Mild,17.8,Mild,20.9,From East-southeast,,Wed 8:49 pm,https://www.timeanddate.com/weather/usa/houston
+Indianapolis,USA,Passing clouds,Cool,10.6,Mild,25.7,From Southeast,,Wed 9:49 pm,https://www.timeanddate.com/weather/usa/indianapolis
+Islamabad,Pakistan,Passing clouds,Cool,13.9,Mild,14.5,From Northeast,,Thu 7:49 am,https://www.timeanddate.com/weather/pakistan/islamabad
+Istanbul,Turkey,Sprinkles,Passing clouds,7.8,Cold,33.8,From North-northeast,,Thu 5:49 am,https://www.timeanddate.com/weather/turkey/istanbul
+Jakarta,Indonesia,Partly sunny,Hot,31.1,Hot,11.3,From Northwest,,Thu 9:49 am,https://www.timeanddate.com/weather/indonesia/jakarta
+Jerusalem,Israel,Quite cool,,10.0,Cold,,Calm,,Thu 4:49 am,https://www.timeanddate.com/weather/israel/jerusalem
+Johannesburg,South Africa,Overcast,Mild,18.9,Mild,29.0,From West,,Thu 4:49 am,https://www.timeanddate.com/weather/south-africa/johannesburg
+Kabul,Afghanistan,Passing clouds,Cool,12.2,Mild,6.4,From Northeast,,Thu 7:19 am,https://www.timeanddate.com/weather/afghanistan/kabul
+Karachi,Pakistan,Haze,Refreshingly cool,15.0,Mild,3.2,From North,,Thu 7:49 am,https://www.timeanddate.com/weather/pakistan/karachi
+Kathmandu,Nepal,Fog,Cool,10.0,Cold,3.2,From North,,Thu 8:34 am,https://www.timeanddate.com/weather/nepal/kathmandu
+Khartoum,Sudan,Clear,Refreshingly cool,13.9,Mild,9.7,From Northwest,,Thu 4:49 am,https://www.timeanddate.com/weather/sudan/khartoum
+Kingston,Jamaica,Warm,,28.9,Warm,29.0,From North-northwest,,Wed 9:49 pm,https://www.timeanddate.com/weather/jamaica/kingston
+Kinshasa,Congo Dem. Rep.,Clear,Mild,22.8,Warm,1.6,From Southwest,,Thu 3:49 am,https://www.timeanddate.com/weather/congo-demrep/kinshasa
+Kiritimati,Kiribati,Broken clouds,Warm,27.8,Warm,11.3,From East-northeast,,Thu 4:49 pm,https://www.timeanddate.com/weather/kiribati/kiritimati
+Kolkata,India,Fog,Mild,18.9,Mild,11.3,From North-northwest,,Thu 8:19 am,https://www.timeanddate.com/weather/india/kolkata
+Kuala Lumpur,Malaysia,Passing clouds,Warm,28.9,Warm,4.8,From North-northwest,,Thu 10:49 am,https://www.timeanddate.com/weather/malaysia/kuala-lumpur
+Kuwait City,Kuwait,Light rain,Passing clouds,21.1,Warm,25.7,From Southwest,,Thu 5:49 am,https://www.timeanddate.com/weather/kuwait/kuwait-city
+Kyiv,Ukraine,Clear,Cold,-4.4,Freezing,6.4,From West-northwest,,Thu 4:49 am,https://www.timeanddate.com/weather/ukraine/kyiv
+La Paz,Bolivia,Passing clouds,Cool,11.7,Mild,17.7,From East-northeast,,Wed 10:49 pm,https://www.timeanddate.com/weather/bolivia/la-paz
+Lagos,Nigeria,Passing clouds,Warm,26.1,Warm,3.2,From North,,Thu 3:49 am,https://www.timeanddate.com/weather/nigeria/lagos
+Lahore,Pakistan,Fog,Cool,12.8,Mild,0.0,Calm,,Thu 7:49 am,https://www.timeanddate.com/weather/pakistan/lahore
+Las Vegas,USA,Scattered clouds,Refreshingly cool,16.1,Mild,0.0,Calm,,Wed 6:49 pm,https://www.timeanddate.com/weather/usa/las-vegas
+Lima,Peru,Overcast,Warm,27.2,Warm,43.4,From South,,Wed 9:49 pm,https://www.timeanddate.com/weather/peru/lima
+Lisbon,Portugal,Clear,Cool,7.8,Cold,8.0,From Northeast,,Thu 2:49 am,https://www.timeanddate.com/weather/portugal/lisbon
+London,United Kingdom,Drizzle,Low clouds,8.9,Cold,20.9,From North-northeast,,Thu 2:49 am,https://www.timeanddate.com/weather/uk/london
+Los Angeles,USA,Clear,Mild,20.0,Mild,4.8,From West-southwest,,Wed 6:49 pm,https://www.timeanddate.com/weather/usa/los-angeles
+Madrid,Spain,Fog,Chilly,2.2,Cold,1.6,From North,,Thu 3:49 am,https://www.timeanddate.com/weather/spain/madrid
+Managua,Nicaragua,Passing clouds,Warm,27.8,Warm,8.0,From East,,Wed 8:49 pm,https://www.timeanddate.com/weather/nicaragua/managua
+Manila,Philippines,Partly sunny,Warm,26.7,Warm,11.3,From North-northwest,,Thu 10:49 am,https://www.timeanddate.com/weather/philippines/manila
+Melbourne,Australia,Sunny,Hot,32.2,Hot,35.4,From Northwest,,Thu 1:49 pm,https://www.timeanddate.com/weather/australia/melbourne
+Mexico City,Mexico,Clear,Mild,17.2,Mild,8.0,From South,,Wed 8:49 pm,https://www.timeanddate.com/weather/mexico/mexico-city
+Miami,USA,Passing clouds,Warm,26.7,Warm,14.5,From East-northeast,,Wed 9:49 pm,https://www.timeanddate.com/weather/usa/miami
+Minneapolis,USA,Passing clouds,Cool,8.3,Cold,25.7,From Southeast,,Wed 8:49 pm,https://www.timeanddate.com/weather/usa/minneapolis
+Minsk,Belarus,Ice fog,Cold,-3.9,Freezing,4.8,From South-southwest,,Thu 5:49 am,https://www.timeanddate.com/weather/belarus/minsk
+Montevideo,Uruguay,Passing clouds,Refreshingly cool,13.9,Mild,25.7,From South,,Wed 11:49 pm,https://www.timeanddate.com/weather/uruguay/montevideo
+Montréal,Canada,Passing clouds,Chilly,2.2,Cold,12.9,From South,,Wed 9:49 pm,https://www.timeanddate.com/weather/canada/montreal
+Moscow,Russia,Fog,Chilly,-3.9,Freezing,3.2,From East,,Thu 5:49 am,https://www.timeanddate.com/weather/russia/moscow
+Mumbai,India,Clear,Pleasantly warm,26.1,Warm,14.5,From East-northeast,,Thu 8:19 am,https://www.timeanddate.com/weather/india/mumbai
+Nairobi,Kenya,Passing clouds,Mild,17.2,Mild,11.3,From Northeast,,Thu 5:49 am,https://www.timeanddate.com/weather/kenya/nairobi
+Nassau,Bahamas,Passing clouds,Warm,27.2,Warm,8.0,From East,,Wed 9:49 pm,https://www.timeanddate.com/weather/bahamas/nassau
+New Delhi,India,Fog,Cool,11.7,Mild,0.0,Calm,,Thu 8:19 am,https://www.timeanddate.com/weather/india/new-delhi
+New Orleans,USA,Clear,Cool,16.1,Mild,19.3,From East-southeast,,Wed 8:49 pm,https://www.timeanddate.com/weather/usa/new-orleans
+New York,USA,Clear,Cool,7.8,Cold,0.0,Calm,,Wed 9:49 pm,https://www.timeanddate.com/weather/usa/new-york
+Oslo,Norway,Passing clouds,Chilly,-1.1,Freezing,4.8,From South,,Thu 3:49 am,https://www.timeanddate.com/weather/norway/oslo
+Ottawa,Canada,Passing clouds,Chilly,0.0,Freezing,4.8,From East-southeast,,Wed 9:49 pm,https://www.timeanddate.com/weather/canada/ottawa
+Paris,France,Clear,Quite cool,6.1,Cold,4.8,From South,,Thu 3:49 am,https://www.timeanddate.com/weather/france/paris
+Perth,Australia,Sunny,Pleasantly warm,26.1,Warm,12.9,From South-southwest,,Thu 10:49 am,https://www.timeanddate.com/weather/australia/perth
+Philadelphia,USA,Passing clouds,Quite cool,6.1,Cold,4.8,From Southwest,,Wed 9:49 pm,https://www.timeanddate.com/weather/usa/philadelphia
+Phoenix,USA,Passing clouds,Cool,13.3,Mild,8.0,From Southwest,,Wed 7:49 pm,https://www.timeanddate.com/weather/usa/phoenix
+Prague,Czechia,Ice fog,Cold,-3.9,Freezing,8.0,From South-southeast,,Thu 3:49 am,https://www.timeanddate.com/weather/czech-republic/prague
+Reykjavik,Iceland,Light rain,Partly cloudy,7.2,Cold,29.0,From South,,Thu 2:49 am,https://www.timeanddate.com/weather/iceland/reykjavik
+Rio de Janeiro,Brazil,Clear,Warm,25.0,Warm,11.3,From North,,Wed 11:49 pm,https://www.timeanddate.com/weather/brazil/rio-de-janeiro
+Riyadh,Saudi Arabia,Passing clouds,Mild,22.2,Warm,8.0,From West-northwest,,Thu 5:49 am,https://www.timeanddate.com/weather/saudi-arabia/riyadh
+Rome,Italy,Clear,Chilly,2.2,Cold,9.7,From Northeast,,Thu 3:49 am,https://www.timeanddate.com/weather/italy/rome
+Salt Lake City,USA,Passing clouds,Cool,7.8,Cold,0.0,Calm,,Wed 7:50 pm,https://www.timeanddate.com/weather/usa/salt-lake-city
+San Francisco,USA,Clear,Cool,15.6,Mild,16.1,From West,,Wed 6:50 pm,https://www.timeanddate.com/weather/usa/san-francisco
+San Juan,Puerto Rico,Passing clouds,Warm,27.2,Warm,0.0,Calm,,Wed 10:50 pm,https://www.timeanddate.com/weather/puerto-rico/san-juan
+San Salvador,El Salvador,Passing clouds,Warm,27.8,Warm,8.0,From Northeast,,Wed 8:50 pm,https://www.timeanddate.com/weather/el-salvador/san-salvador
+Santiago,Chile,Clear,Mild,20.0,Mild,19.3,From Southeast,,Wed 11:50 pm,https://www.timeanddate.com/weather/chile/santiago
+Santo Domingo,Dominican Republic,Passing clouds,Warm,27.8,Warm,11.3,From Northeast,,Wed 10:50 pm,https://www.timeanddate.com/weather/dominican-republic/santo-domingo
+São Paulo,Brazil,Passing clouds,Mild,22.8,Warm,9.7,From West-northwest,,Wed 11:50 pm,https://www.timeanddate.com/weather/brazil/sao-paulo
+Seattle,USA,Clear,Cool,8.9,Cold,8.0,From South-southeast,,Wed 6:50 pm,https://www.timeanddate.com/weather/usa/seattle
+Seoul,South Korea,Light rain,Mostly cloudy,7.2,Cold,8.0,From Northwest,,Thu 11:50 am,https://www.timeanddate.com/weather/south-korea/seoul
+Shanghai,China,Partly sunny,Mild,18.9,Mild,12.9,From North-northwest,,Thu 10:50 am,https://www.timeanddate.com/weather/china/shanghai
+Singapore,Singapore,Partly sunny,Warm,31.1,Hot,9.7,From North-northeast,,Thu 10:50 am,https://www.timeanddate.com/weather/singapore/singapore
+Sofia,Bulgaria,Passing clouds,Cold,-6.7,Freezing,0.0,Calm,,Thu 4:50 am,https://www.timeanddate.com/weather/bulgaria/sofia
+St. John's,Canada,Passing clouds,Chilly,-2.8,Freezing,51.5,From West-northwest,,Wed 11:20 pm,https://www.timeanddate.com/weather/canada/st-johns
+Stockholm,Sweden,Passing clouds,Quite cool,5.0,Cold,12.9,From West-northwest,,Thu 3:50 am,https://www.timeanddate.com/weather/sweden/stockholm
+Suva,Fiji,Overcast,Warm,27.8,Warm,43.4,From East,,Thu 2:50 pm,https://www.timeanddate.com/weather/fiji/suva
+Sydney,Australia,Sunny,Extremely hot,37.8,Hot,25.7,From Northwest,,Thu 1:50 pm,https://www.timeanddate.com/weather/australia/sydney
+Taipei,Taiwan,Passing clouds,Warm,26.1,Warm,3.2,From North,,Thu 10:50 am,https://www.timeanddate.com/weather/taiwan/taipei
+Tallinn,Estonia,Light rain,Low clouds,6.1,Cold,19.3,From Southwest,,Thu 4:50 am,https://www.timeanddate.com/weather/estonia/tallinn
+Tashkent,Uzbekistan,Light rain,Overcast,5.6,Cold,3.2,From South-southwest,,Thu 7:50 am,https://www.timeanddate.com/weather/uzbekistan/tashkent
+Tegucigalpa,Honduras,Passing clouds,Mild,22.2,Warm,8.0,From North-northeast,,Wed 8:50 pm,https://www.timeanddate.com/weather/honduras/tegucigalpa
+Tokyo,Japan,Broken clouds,Cool,13.9,Mild,4.8,From East-northeast,,Thu 11:50 am,https://www.timeanddate.com/weather/japan/tokyo
+Toronto,Canada,Passing clouds,Quite cool,5.0,Cold,4.8,From South-southwest,,Wed 9:50 pm,https://www.timeanddate.com/weather/canada/toronto
+Vancouver,Canada,Light rain,Overcast,7.2,Cold,14.5,From East-northeast,,Wed 7:50 pm,https://www.timeanddate.com/weather/canada/vancouver
+Vienna,Austria,Passing clouds,Cold,-5.0,Freezing,4.8,From North-northeast,,Thu 3:50 am,https://www.timeanddate.com/weather/austria/vienna
+Warsaw,Poland,Clear,Cold,-7.8,Freezing,4.8,From South-southwest,,Thu 3:50 am,https://www.timeanddate.com/weather/poland/warsaw
+Washington DC,USA,Passing clouds,Cool,7.2,Cold,8.0,From South,,Wed 9:50 pm,https://www.timeanddate.com/weather/usa/washington-dc
+Winnipeg,Canada,Chilly,,-0.6,Freezing,3.2,From West-northwest,,Wed 9:50 pm,https://www.timeanddate.com/weather/canada/winnipeg
+Yangon,Myanmar,Clear,Mild,23.9,Warm,11.3,From North-northwest,,Thu 9:20 am,https://www.timeanddate.com/weather/myanmar/yangon
+Zagreb,Croatia,Ice fog,Cold,-10.0,Freezing,1.6,From South-southwest,,Thu 3:50 am,https://www.timeanddate.com/weather/croatia/zagreb
+Zürich,Switzerland,Ice fog,Chilly,-1.1,Freezing,3.2,From North,,Thu 3:50 am,https://www.timeanddate.com/weather/switzerland/zurich
