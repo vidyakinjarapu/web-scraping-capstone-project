@@ -75,4 +75,6 @@ with sqlite3.connect("weather.db") as conn:
     clean_df.assign(temp_band=clean_df["temp_band"].astype(str)).to_sql(
         "weather", conn, if_exists="replace", index=False)
 
+conn.close()
+
 print("\nSaved clean_weather.csv and weather.db")
